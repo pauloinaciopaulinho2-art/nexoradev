@@ -1,0 +1,25 @@
+/* V15: consistent editorial labels and violet index numbers. */
+:root{--nx-label-font:"Space Grotesk","Segoe UI",Arial,sans-serif;--nx-number-font:"Orbitron","Segoe UI",Arial,sans-serif}
+body .label,body .eclipse-values>span,body .deck-card small,body .project-index-category,body .service-tag,body .service-eyebrow{font-family:var(--nx-label-font);font-weight:500;letter-spacing:.075em}
+body .section-label{font-weight:600;letter-spacing:.095em}
+body .nx-neon-num{display:inline-block;font-family:var(--nx-number-font);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.015em;color:#e7c9ff;text-shadow:0 0 5px #bd75ff,0 0 12px #a44cff9c,0 0 21px #8a2cff60;transition:color .25s,text-shadow .25s;line-height:1.2}
+body .label .nx-neon-num,body .eclipse-values .nx-neon-num,body .deck-card small .nx-neon-num{font-size:1.18em}
+body .step>span.nx-neon-num{font-size:clamp(32px,4vw,48px);line-height:1.15;letter-spacing:-.04em}
+body .project-index-list a .project-index-label{display:flex;align-items:center;gap:10px;min-width:0}
+body .project-index-list .project-neon-number{flex:none;font-size:clamp(25px,2.65vw,36px);line-height:1.15;letter-spacing:-.045em}
+body .project-index-list .project-index-category{min-width:0;overflow-wrap:anywhere;letter-spacing:.06em}
+body .price{font-family:var(--nx-label-font);font-variant-numeric:tabular-nums}
+body :is(.project-index-list a,.deck-card,.service,.step,.plan):is(:hover,:focus-within) .nx-neon-num{color:#fff4ff;text-shadow:0 0 4px #fff,0 0 12px #c875ff,0 0 24px #a143ff,0 0 34px #a143ff80}
+@media(max-width:760px){body .project-index-list a .project-index-label{gap:7px}body .project-index-list .project-neon-number{font-size:25px}}
+@media(prefers-reduced-motion:reduce){body .nx-neon-num{transition:none}}
+
+/* V16 — One futuristic type system for editorial identifiers. */
+:root{--nx-caption-font:var(--nx-number-font);--nx-caption-size:11px;--nx-caption-spacing:.075em}
+body .label,body .section-label,body .services-note,body .eclipse-values>span,body .deck-card small,body .project-index-category,body .service-tag,body .service-eyebrow,body .nx-intro small{font-family:var(--nx-caption-font);font-weight:600;letter-spacing:var(--nx-caption-spacing)}
+body .label,body .section-label,body .services-note,body .eclipse-values>span,body .project-index-category{font-size:var(--nx-caption-size);line-height:1.5}
+body .project-index-list a .label{font-size:var(--nx-caption-size);letter-spacing:var(--nx-caption-spacing)}
+body .services-note{flex-wrap:wrap;align-items:baseline}
+body .service-meta{flex-wrap:wrap}
+body .scene-index,body .scene-hint{font-size:10px}
+body .eclipse-values>span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px){:root{--nx-caption-size:10px;--nx-caption-spacing:.045em}body .services-note{row-gap:6px}body .scene-index,body .scene-hint{font-size:8px}body .eclipse-values>span{font-size:9px}body .deck-top{flex-wrap:wrap}}

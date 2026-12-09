@@ -1,0 +1,1 @@
+document.querySelector('#booking').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#result').textContent='Simulação: '+document.querySelector('#treatment').value+' — '+document.querySelector('#period').value+'. Nenhuma solicitação foi enviada.'});
